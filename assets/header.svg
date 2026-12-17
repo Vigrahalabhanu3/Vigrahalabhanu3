@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+<title id="title">Vighrahala Bhanu Prasad</title><desc id="desc">Full Stack Developer</desc>
+<defs><linearGradient id="accent"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#C084FC"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#334155" stroke-opacity=".25"/></pattern></defs>
+<rect x="1" y="1" width="958" height="218" rx="16" fill="#0B1120" stroke="#334155"/>
+<rect x="2" y="2" width="956" height="216" rx="15" fill="url(#grid)"/>
+<path d="M40 37h80M40 37v22M920 183h-80M920 183v-22" stroke="url(#accent)" stroke-width="2" fill="none"/>
+<rect x="40" y="79" width="5" height="76" rx="2" fill="url(#accent)"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="65" y="65" font-size="13" font-weight="700" letter-spacing="4" fill="#22D3EE">DEVELOPER PROFILE</text>
+<text x="65" y="119" font-size="44" font-weight="750" fill="#F1F5F9">Vighrahala Bhanu Prasad</text>
+<text x="66" y="155" font-size="20" font-weight="600" fill="#C084FC">FULL STACK  /  AI APPLICATIONS  /  CLOUD</text>
+</g><g fill="none" stroke="#22D3EE" stroke-width="2" opacity=".7"><path d="m850 82-19 20 19 20m39-40 19 20-19 20m-12-48-16 56"/></g>
+<rect x="65" y="181" width="130" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
