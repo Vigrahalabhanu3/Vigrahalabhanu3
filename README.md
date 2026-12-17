@@ -3,7 +3,7 @@
   <br/><br/>
   <a href="https://www.linkedin.com/in/bhanu-prasad-848003289/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="36"/></a>
   <a href="mailto:banuvigrahala@gmail.com"><img src="./assets/email.svg" alt="Email" height="36"/></a>
-  <a href="https://github.com/Vigrahalabhanu3/bhanu-dev-portfolio"><img src="./assets/portfolio.svg" alt="Portfolio source" height="36"/></a>
+  <a href="https://dev-portfolio.banuvigrahala.workers.dev/"><img src="./assets/portfolio.svg" alt="Portfolio source" height="36"/></a>
   <a href="https://github.com/Vigrahalabhanu3"><img src="./assets/github.svg" alt="GitHub" height="36"/></a>
 </div>
 
