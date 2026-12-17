@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 218" width="800" height="218" role="img" aria-label="Bhanu Prasad Vigrahala, Full Stack Developer"><style>.surface{fill:#fff}.border{stroke:#dbe4f0}.primary{fill:#0f172a}.secondary{fill:#475569}.muted{fill:#64748b}.accent{fill:#2563eb}.accentStroke{stroke:#2563eb}.tint{fill:#eff6ff}.chip{fill:#f1f5f9}.chipText{fill:#475569}@media(prefers-color-scheme:dark){.surface{fill:#161b22}.border{stroke:#30363d}.primary{fill:#f0f6fc}.secondary{fill:#b1bac4}.muted{fill:#8b949e}.accent{fill:#79b8ff}.accentStroke{stroke:#79b8ff}.tint{fill:#1c2d45}.chip{fill:#21262d}.chipText{fill:#c9d1d9}}</style>
+<rect x="1" y="1" width="798" height="216" rx="15" class="surface border" stroke-width="1"/>
+<defs><clipPath id="clip"><rect x="1" y="1" width="798" height="216" rx="15"/></clipPath><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94a3b8" opacity=".32"/></pattern></defs>
+<g clip-path="url(#clip)"><rect x="572" width="228" height="218" class="tint"/><rect x="572" width="228" height="218" fill="url(#dots)"/><path d="M572 0v218" class="border" fill="none"/></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect x="28" y="25" width="164" height="26" rx="13" class="tint"/><circle cx="43" cy="38" r="3.5" class="accent"/><text x="54" y="42" font-size="10" font-weight="700" letter-spacing="1.2" class="accent">FULL STACK DEVELOPER</text>
+<text x="28" y="90" font-size="34" font-weight="750" letter-spacing="-1.4" class="primary">Bhanu Prasad Vigrahala</text>
+<text x="29" y="122" font-size="16" font-weight="600" class="secondary">MERN stack · AI applications · Cloud</text>
+<text x="29" y="152" font-size="13" class="muted">Building thoughtful interfaces, reliable APIs</text><text x="29" y="171" font-size="13" class="muted">and practical AI integrations.</text>
+<path d="M30 191h35" stroke-width="3" stroke-linecap="round" class="accentStroke"/>
+<g transform="translate(608 53)"><rect width="158" height="112" rx="12" class="surface border" stroke-width="1"/><path d="M0 27h158" class="border"/><circle cx="13" cy="13.5" r="3" fill="#94a3b8"/><circle cx="24" cy="13.5" r="3" fill="#94a3b8"/><circle cx="35" cy="13.5" r="3" fill="#94a3b8"/><g fill="none" class="accentStroke" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"><path d="m60 53-15 13 15 13m38-26 15 13-15 13m-13-32-12 38"/></g><text x="79" y="99" text-anchor="middle" font-size="9" letter-spacing="1.7" class="muted">BUILD / SHIP</text></g>
+</g></svg>

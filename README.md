@@ -1,99 +1,46 @@
-<h1>Hi, I'm Bhanu Prasad Vigrahala</h1>
+<div align="center">
+  <img src="./assets/profile-hero.svg" width="100%" alt="Bhanu Prasad Vigrahala — Full Stack Developer" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/bhanu-prasad-848003289/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="36"/></a>
+  <a href="mailto:banuvigrahala@gmail.com"><img src="./assets/email.svg" alt="Email" height="36"/></a>
+  <a href="https://github.com/Vigrahalabhanu3/bhanu-dev-portfolio"><img src="./assets/portfolio.svg" alt="Portfolio source" height="36"/></a>
+  <a href="https://github.com/Vigrahalabhanu3"><img src="./assets/github.svg" alt="GitHub" height="36"/></a>
+</div>
 
-<strong>Full Stack Developer</strong> · MERN Stack · AI Applications
+## Featured work
 
-I build full-stack web applications with clean interfaces, reliable APIs and practical AI integrations.
+<p align="center">
+  <a href="https://github.com/Vigrahalabhanu3/atsly-resume"><img src="./assets/project-atsly.svg" width="49%" alt="ATSly — AI resume analysis"/></a>
+  <a href="https://github.com/Vigrahalabhanu3/image-bucket"><img src="./assets/project-bucket.svg" width="49%" alt="Image Bucket — Cloud media management"/></a>
+  <a href="https://github.com/Vigrahalabhanu3/interview-ai-client"><img src="./assets/project-interview.svg" width="49%" alt="NxtMock — AI interview platform"/></a>
+  <a href="https://github.com/Vigrahalabhanu3/taskify"><img src="./assets/project-taskify.svg" width="49%" alt="Taskify — Full-stack task management"/></a>
+  <a href="https://github.com/Vigrahalabhanu3/FormsAI"><img src="./assets/project-forms.svg" width="49%" alt="FormsAI — AI form builder"/></a>
+  <a href="https://github.com/Vigrahalabhanu3/bhanu-dev-portfolio"><img src="./assets/project-portfolio-card.svg" width="49%" alt="Developer portfolio"/></a>
+</p>
 
-<a href="https://www.linkedin.com/in/bhanu-prasad-848003289/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="116" height="36"/></a>
-<a href="mailto:banuvigrahala@gmail.com"><img src="./assets/email.svg" alt="Email" width="100" height="36"/></a>
-<a href="https://github.com/Vigrahalabhanu3/bhanu-dev-portfolio"><img src="./assets/portfolio.svg" alt="Portfolio source" width="120" height="36"/></a>
-<a href="https://github.com/Vigrahalabhanu3"><img src="./assets/github.svg" alt="GitHub" width="104" height="36"/></a>
+[NxtMock backend ↗](https://github.com/Vigrahalabhanu3/interview-ai-server) · [All repositories ↗](https://github.com/Vigrahalabhanu3?tab=repositories)
 
-## Featured projects
+## Tech stack
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>ATSly</h3>
-<p>AI resume analysis, job matching, ATS scores and usage credits.</p>
-<p><code>Next.js</code> <code>MongoDB</code> <code>Gemini</code></p>
-<a href="https://github.com/Vigrahalabhanu3/atsly-resume"><strong>View repository →</strong></a>
-</td>
-<td width="50%" valign="top">
-<h3>Image Bucket</h3>
-<p>Cloud media uploads, signed upload APIs and asset management.</p>
-<p><code>React</code> <code>Cloudflare</code> <code>Cloudinary</code></p>
-<a href="https://github.com/Vigrahalabhanu3/image-bucket"><strong>View repository →</strong></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>NxtMock · AI Interview</h3>
-<p>AI interview practice, voice generation and candidate evaluation.</p>
-<p><code>React</code> <code>Node.js</code> <code>ElevenLabs</code></p>
-<a href="https://github.com/Vigrahalabhanu3/interview-ai-client"><strong>Frontend</strong></a> · <a href="https://github.com/Vigrahalabhanu3/interview-ai-server"><strong>Backend</strong></a>
-</td>
-<td width="50%" valign="top">
-<h3>Taskify</h3>
-<p>Secure multi-user task management, filters and file attachments.</p>
-<p><code>Next.js</code> <code>NestJS</code> <code>MongoDB</code></p>
-<a href="https://github.com/Vigrahalabhanu3/taskify"><strong>View repository →</strong></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>FormsAI</h3>
-<p>AI-generated forms, interactive editing and response analytics.</p>
-<p><code>React</code> <code>Express</code> <code>Groq</code></p>
-<a href="https://github.com/Vigrahalabhanu3/FormsAI"><strong>View repository →</strong></a>
-</td>
-<td width="50%" valign="top">
-<h3>Developer Portfolio</h3>
-<p>Project showcase, certifications and developer resource library.</p>
-<p><code>React</code> <code>TypeScript</code> <code>Vite</code></p>
-<a href="https://github.com/Vigrahalabhanu3/bhanu-dev-portfolio"><strong>View repository →</strong></a>
-</td>
-</tr>
-</table>
+**Frontend** · React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS  
+**Backend** · Node.js, Express, NestJS, REST APIs, JWT  
+**Database & cloud** · MongoDB, Cloudflare, Cloudinary  
+**AI & tooling** · Gemini, Groq, ElevenLabs, Git, GitHub Actions
 
-[Explore all repositories →](https://github.com/Vigrahalabhanu3?tab=repositories)
+## Achievements
 
-## Technical skills
+<a href="https://github.com/Vigrahalabhanu3?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="64" alt="YOLO achievement"/></a>
+<a href="https://github.com/Vigrahalabhanu3?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="64" alt="Pull Shark achievement"/></a>
 
-| Area | Technologies |
-| :--- | :--- |
-| Frontend | JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS |
-| Backend | Node.js, Express, NestJS, REST APIs, JWT |
-| Database & cloud | MongoDB, Cloudflare, Cloudinary |
-| AI integrations | Gemini, Groq, ElevenLabs |
-| Developer tools | Git, GitHub, GitHub Actions |
+**YOLO · Pull Shark** · [GitHub achievements ↗](https://github.com/Vigrahalabhanu3?tab=achievements)
 
-## Achievements & certifications
+[![Gold · Full Stack Web Development](./assets/gold-cert.svg)](https://res.cloudinary.com/dzu7g2yts/image/upload/f_auto,q_auto/v1797076273/clouddrop/jmcjtkqwrqhmqz2ylm26.png)
 
-<table>
-<tr>
-<td align="center" width="130">
-<a href="https://github.com/Vigrahalabhanu3?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="70" alt="YOLO achievement"/></a><br/><strong>YOLO</strong>
-</td>
-<td align="center" width="130">
-<a href="https://github.com/Vigrahalabhanu3?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="70" alt="Pull Shark achievement"/></a><br/><strong>Pull Shark</strong>
-</td>
-<td valign="middle">
-<strong>GitHub achievements</strong><br/>
-<a href="https://github.com/Vigrahalabhanu3?tab=achievements">View earned badges →</a>
-</td>
-</tr>
-</table>
-
-**Full Stack Web Development — Gold** · FutureSkills Prime / nasscom · 2026  
-**[Software Engineer Intern](https://www.hackerrank.com/certificates/40b10b126698)** · HackerRank certification · 2026  
-**Node.js & Developer Foundations** · NxtWave · 2026
+[HackerRank — Software Engineer Intern ↗](https://www.hackerrank.com/certificates/40b10b126698) · NxtWave — Node.js & Developer Foundations
 
 ## Coding streak
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vigrahalabhanu3/Vigrahalabhanu3/output/streak-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/Vigrahalabhanu3/Vigrahalabhanu3/output/streak-light.svg" width="480" alt="Current and longest GitHub contribution streak, past 365 days"/>
+  <img src="https://raw.githubusercontent.com/Vigrahalabhanu3/Vigrahalabhanu3/output/streak-light.svg" width="480" alt="Current and longest GitHub contribution streak"/>
 </picture>
-
-<sub>Automatically refreshed from GitHub contribution data. Full contribution history is available below on this profile.</sub>
