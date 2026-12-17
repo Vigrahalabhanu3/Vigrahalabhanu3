@@ -114,40 +114,35 @@ def measure(days):
     return total, sum(active), current, longest
 
 
-def render(days, source):
-    total, active, current, longest = measure(days)
-    metrics = [(f"{total:,}" if total is not None else str(active), "Contributions" if total is not None else "Active days"),
-               (str(current), "Current streak · days"), (str(longest), "Longest streak · days")]
-    elements = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-labelledby="title">',
-                '<title id="title">GitHub activity for the past 365 days</title>',
-                '<rect x="1" y="1" width="958" height="238" rx="15" fill="#0B1120" stroke="#334155"/>',
-                '<g font-family="system-ui, sans-serif">']
-    for i, (value, label) in enumerate(metrics):
-        x = 160 + i * 320
-        color = "#C084FC" if i == 1 else "#22D3EE"
-        elements += [f'<text x="{x}" y="48" text-anchor="middle" fill="{color}" font-size="32" font-weight="700">{value}</text>',
-                     f'<text x="{x}" y="73" text-anchor="middle" fill="#CBD5E1" font-size="14">{html.escape(label)}</text>']
-    offset = (days[0][0].weekday() + 1) % 7
-    for i, (day, count, level) in enumerate(days):
-        pos = i + offset
-        x, y = 51 + (pos // 7) * 16, 94 + (pos % 7) * 16
-        label = f"{day}: {count} contributions" if count is not None else f"{day}: activity level {level}"
-        elements.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{COLORS[max(0,min(4,level))]}"><title>{html.escape(label)}</title></rect>')
-    elements += [f'<text x="51" y="224" fill="#94A3B8" font-size="12">365-day calendar · {html.escape(source)} · refreshed {TODAY} UTC</text>', '</g></svg>']
-    return "".join(elements)
+def render(days, source, dark=False):
+    _, _, current, longest = measure(days)
+    text = "#E2E8F0" if dark else "#0F172A"
+    muted = "#94A3B8" if dark else "#64748B"
+    blue = "#93C5FD" if dark else "#2563EB"
+    border = "#334155" if dark else "#E2E8F0"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="480" height="82" viewBox="0 0 480 82" role="img" aria-label="Current and longest contribution streak">
+    <g font-family="system-ui, sans-serif">
+      <path d="M240 10v51" stroke="{border}"/>
+      <text x="120" y="29" fill="{blue}" font-size="26" font-weight="700" text-anchor="middle">{current} days</text>
+      <text x="120" y="48" fill="{text}" font-size="12" text-anchor="middle">Current streak</text>
+      <text x="360" y="29" fill="{text}" font-size="26" font-weight="700" text-anchor="middle">{longest} days</text>
+      <text x="360" y="48" fill="{text}" font-size="12" text-anchor="middle">Longest streak</text>
+      <text x="240" y="74" fill="{muted}" font-size="10" text-anchor="middle">Past 365 days · updated {TODAY} UTC</text>
+    </g></svg>"""
 
 
 def main():
     try:
-        days = normalize(graph_calendar())
-        source = "GitHub GraphQL"
-    except Exception:
         days = normalize(public_calendar())
         source = "GitHub public calendar"
-    path = pathlib.Path("dist/profile-activity.svg")
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(render(days, source), encoding="utf-8")
-    print("Generated contribution card from", source)
+    except Exception:
+        days = normalize(graph_calendar())
+        source = "GitHub GraphQL"
+    for theme in ("light", "dark"):
+        path = pathlib.Path(f"dist/streak-{theme}.svg")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(render(days, source, dark=theme == "dark"), encoding="utf-8")
+    print("Generated streak from", source)
 
 
 if __name__ == "__main__":

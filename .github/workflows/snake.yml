@@ -1,4 +1,4 @@
-name: Generate profile activity
+name: Refresh coding streak
 
 on:
   schedule:
@@ -22,20 +22,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Generate contribution statistics
+      - name: Generate coding streak
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: Vigrahalabhanu3
         run: python3 scripts/profile_activity.py
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: Vigrahalabhanu3
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%230891b2&color_dots=%23ebedf0,%23a5f3fc,%2367e8f9,%230891b2,%23164e63
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23c084fc&color_dots=%231e293b,%23164e63,%230891b2,%2322d3ee,%23a5f3fc
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
+          keep_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
